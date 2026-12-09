@@ -2,6 +2,7 @@
 Retraining Orchestrator component for managing model retraining workflows
 Integrates with Apache Airflow for workflow orchestration
 """
+import asyncio
 from datetime import datetime, timedelta
 from typing import Dict, Optional
 import redis.asyncio as redis
